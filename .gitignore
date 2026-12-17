@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mlflow/
+*.pyc
+feature_store/data/registry.db*
+feature_store/data/*.parquet
+dvc_pipeline/data/
+mlruns/

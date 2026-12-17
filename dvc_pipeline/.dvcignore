@@ -1,0 +1,3 @@
+# Keep DVC cache and virtual environments out of the pipeline.
+.venv/
+__pycache__/
