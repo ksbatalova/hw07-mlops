@@ -12,8 +12,7 @@ Optuna с nested MLflow runs, Custom PyFunc и Model Registry alias `Champion`.
   `prepare_fraud_dataset.py` и данные OlistGuard.
 
 Ожидаемая структура репозитория: `common/` и `hw07_mlflow_feast_dvc/`
-расположены рядом. Если исходный `common/` лежит в другом месте, поправьте
-пути в `dvc_pipeline/dvc.yaml` и `training/train_optuna.py`.
+расположены рядом.
 
 ## 1. Установка и инфраструктура
 
